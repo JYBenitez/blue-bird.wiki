@@ -71,7 +71,8 @@ Una de las decisiones clave fue construir la aplicación de manera monolítica p
 ### 🗃️ Elección futura de base de datos para Timeline
 Para el componente de timeline, se consideró que una base de datos relacional (PostgreSQL) es suficiente en la etapa inicial. Sin embargo, en una escala mayor (millones de usuarios y relaciones), se investigó el uso de bases de datos NoSQL.
 
-### 🔍 Según la investigación realizada, Apache Cassandra se destaca como una de las opciones más adecuadas debido a:
+### 🔍 Según la investigación realizada, 
+Apache Cassandra se destaca como una de las opciones más adecuadas debido a:
 
 * Alta disponibilidad
 
